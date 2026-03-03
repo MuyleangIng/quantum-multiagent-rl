@@ -25,7 +25,3 @@ quantum-multiagent-rl/
 └── experiments/       # Simulation logs and benchmark results
 
 ```
-
----
-
-### 🎓 Academic Context
